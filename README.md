@@ -2,7 +2,7 @@
 
 **Live site:** https://dhruv97270.github.io
 
-Aspiring SOC Analyst based in Hamilton, ON, with postgraduate certificates in Cyber Security Analytics and Artificial Intelligence.
+Cybersecurity Analyst based in Hamilton, ON, with a Bachelor of Computer Science and postgraduate certificates in Cyber Security Analytics and Artificial Intelligence.
 
 ## Projects
 
